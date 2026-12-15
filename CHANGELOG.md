@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+## [0.2.0] - 2026-12-15
+
 ### Added
 
 - Exceptions and UI freezes can be reported to the plugin's author from the IDE's error dialog (JetBrains Marketplace error reporting)

@@ -24,9 +24,12 @@
     ]]></description>
 
     <change-notes><![CDATA[
-    First release: one SDK per LTS version based on SDKMAN!, update notifications, <code>.sdkmanrc</code>
-    checks, stable <code>~/.jdks-lts</code> links and optional <code>toolchains.xml</code> updates.
-    Removing other SDKs and choosing JDKs outside SDKMAN are experimental and off by default.
+    <ul>
+      <li>No more UI freezes from a sync: creating SDKs and checking their homes now runs in the background.</li>
+      <li>Exceptions and UI freezes can be reported to the author from the IDE's error dialog.</li>
+      <li>An SDK entry without a version gets it from the JDK's <code>release</code> file, so projects move to the managed SDK instead of keeping a duplicate.</li>
+      <li>"Java SDKs updated" lists the SDK changes first and shortens paths in the home directory to <code>~</code>.</li>
+    </ul>
     ]]></change-notes>
 
     <depends>com.intellij.modules.platform</depends>
