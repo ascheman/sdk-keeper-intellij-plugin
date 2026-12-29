@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+### Added
+
+- The plugin page says what the first start changes, and links to the documentation and a privacy note (`PRIVACY.md`).
+
 ## [0.2.0] - 2026-12-15
 
 ### Added

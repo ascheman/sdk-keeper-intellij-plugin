@@ -21,6 +21,13 @@
           one-click updates to the latest release of the line or the latest LTS line</li>
     </ul>
     The plugin queries the foojay Disco API (LTS versions) and the SDKMAN API (available releases).
+    <p><b>On first start</b> the plugin syncs right away:
+    it adds one Java SDK per LTS version, named by its major (<code>17</code>, <code>21</code>, <code>25</code>),
+    sets the newest one for new projects, and creates the links in <code>~/.jdks-lts</code>.
+    Existing SDKs and project settings stay as they are; removing other SDKs is an experimental option that is off by default.
+    A notification lists every change.</p>
+    <p><a href="https://github.com/ascheman/sdk-keeper-intellij-plugin#readme">Documentation</a> ·
+    <a href="https://github.com/ascheman/sdk-keeper-intellij-plugin/blob/main/PRIVACY.md">Privacy</a></p>
     ]]></description>
 
     <change-notes><![CDATA[

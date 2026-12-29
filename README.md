@@ -148,6 +148,10 @@ CI runs it weekly on Linux and macOS, so changes on SDKMAN's side show up as a f
 - Recover from interrupted SDKMAN downloads (a leftover partial download blocks every retry)
 - Windows support (SDKMAN via WSL/Git Bash)
 
+## Privacy
+
+SDK Keeper collects no usage data; [PRIVACY.md](PRIVACY.md) lists what it contacts and which files outside the IDE it changes.
+
 ## License
 
 Copyright 2026 Gerd Aschemann.
