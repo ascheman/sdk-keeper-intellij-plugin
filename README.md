@@ -147,6 +147,7 @@ CI runs it weekly on Linux and macOS, so changes on SDKMAN's side show up as a f
 - LTS versions from the SDKMAN State API instead of foojay, once it publishes them
 - Recover from interrupted SDKMAN downloads (a leftover partial download blocks every retry)
 - Windows support (SDKMAN via WSL/Git Bash)
+- Python interpreters (Homebrew, uv, pyenv) and broken virtual environments, in PyCharm too: see [docs/design-python.md](docs/design-python.md)
 
 ## Privacy
 
